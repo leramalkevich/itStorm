@@ -60,8 +60,8 @@
                 <div class="authorization-checkbox">
                     <input type="checkbox" id="agree" formControlName="agree">
                     <label for="agree">
-                        Я принимаю <a routerLink="/legal-terms" fragment="terms-agreement" target="_blank">условия пользовательского соглашения</a>
-                        и даю <a routerLink="/legal-terms" fragment="personal-data-agreement" target="_blank">согласие на обработку персональных данных</a>.</label>
+                        Я принимаю <a [routerLink]="['/legal-terms']" fragment="terms-agreement" target="_blank">условия пользовательского соглашения</a>
+                        и даю <a [routerLink]="['/legal-terms']" fragment="personal-data-agreement" target="_blank">согласие на обработку персональных данных</a>.</label>
                 </div>
                 <div class="error-feedback" *ngIf="signupForm.get('agree')?.invalid && (signupForm.get('agree')?.dirty || !signupForm.get('agree')?.untouched)">
                     Необходимо дать согласие
