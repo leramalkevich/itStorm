@@ -42,8 +42,8 @@
         </div>
         <div class="blog-page-pagination" *ngIf="pages.length > 1">
             <div class="pagination-arrow left" [class.disabled]="activeParams.page ? activeParams.page === 1 : true" (click)="openPrevPage()">
-                <img class="active-backward-arrow" src="/assets/images/page/catalogue/previous-pagination-active.png" alt="Active backward arrow">
-                <img class="disabled-backward-arrow" src="/assets/images/page/catalogue/previous-pagination-disabled.png" alt="Disabled backward arrow">
+                <img class="active-backward-arrow" src="assets/images/page/catalogue/previous-pagination-active.png" alt="Active backward arrow">
+                <img class="disabled-backward-arrow" src="assets/images/page/catalogue/previous-pagination-disabled.png" alt="Disabled backward arrow">
             </div>
             <div class="pagination-pages" *ngFor="let page of pages">
                 <a class="pagination-page" (click)="openPage(page)"
